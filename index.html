@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Афзал Саидмуродов · начинающий веб‑разработчик</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <span class="logo">web</span>
+            <nav class="nav">
+                <a class="nav__link" href="#about">Обо мне</a>
+                <a class="nav__link" href="#skills">Навыки</a>
+                <a class="nav__link" href="#projects">Проекты</a>
+                <a class="nav__link" href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+     
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <h1 class="hero__title">Привет, я Афзал Саидмуродов</h1>
+                    <p class="hero__subtitle">начинающий веб‑разработчик</p>
+                    <p class="hero__desc">Пишу чистый код, слежу за семантикой и хочу делать интерфейсы, которые удобны людям. Ищу стажировку или команду.</p>
+                    <a href="#contact" class="btn">Написать мне</a>
+                </div>
+                <div class="hero__photo">
+           
+                    <video class="photo-img" autoplay loop muted playsinline>
+  <source src="IMG_0316.mp4" type="video/mp4">
+
+  <source src="IMG_0316.mp4" type="video/webm">
+  Ваш браузер не поддерживает видео.
+</video>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section__title">Обо мне</h2>
+                <div class="about__content">
+                    <p>В веб-разработку пришёл не случайно: всегда нравилось собирать конструктор и видеть мгновенный результат. Начал с HTML и CSS, а когда добавился JavaScript — понял, что это моё. Сейчас уверенно верстаю под мобилки (mobile first), работаю с Git и стараюсь писать аккуратный код без лишних библиотек.</p>
+                    <p>Моя цель — стать крепким джуном и расти дальше, впитывая опыт команды. Больше всего в разработке ценю возможность решать реальные задачи пользователей.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section__title">Мои инструменты</h2>
+                <div class="skills__grid">
+                    <div class="skill-item">HTML5</div>
+                    <div class="skill-item">CSS3 / Flexbox / Grid</div>
+                    <div class="skill-item">JavaScript (ES6+)</div>
+                    <div class="skill-item">Git / GitHub</div>
+                    <div class="skill-item">Адаптивная вёрстка</div>
+                    <div class="skill-item">Figma (нарезка)</div>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section__title">Проекты, над которыми работал</h2>
+                <div class="projects__grid">
+                    <!-- Карточка 1 (Яндекс Музыка) -->
+                    <div class="project-card">
+                        <div class="project__screenshot">
+                            <img src="rrr.png" alt="Скриншот проекта Яндекс Музыка" class="project__image">
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Яндекс Музыка</h3>
+                            <p class="project__desc">Интерфейс плеера с кастомными элементами управления, адаптивная вёрстка, подгрузка треков.</p>
+                            <p class="project__tech">HTML, CSS, JS</p>
+                            <div class="project__links">
+                                <a href="#" class="btn btn--small" target="_blank">Смотреть</a>
+                                <a href="#" class="btn btn--small btn--outline" target="_blank">Код на GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Карточка 2 (ULTIMA магазин) -->
+                    <div class="project-card">
+                        <div class="project__screenshot">
+                            <img src="34.jpeg" alt="Скриншот интернет-магазина" class="project__image">
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">ULTIMA — витрина брендов</h3>
+                            <p class="project__desc">Страница каталога с фильтрацией, карточками товаров и корзиной на localStorage.</p>
+                            <p class="project__tech">HTML, CSS, JavaScript</p>
+                            <div class="project__links">
+                                <a href="#" class="btn btn--small" target="_blank">Смотреть</a>
+                                <a href="#" class="btn btn--small btn--outline" target="_blank">Код на GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Карточка 3 (Яндекс Дзен) -->
+                    <div class="project-card">
+                        <div class="project__screenshot">
+                            <img src="97428.jpg" alt="Скриншот Дзена" class="project__image">
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Дзен</h3>
+                            <p class="project__desc">Бесконечная лента с карточками статей, адаптив под мобильные устройства.</p>
+                            <p class="project__tech">HTML, CSS, JS</p>
+                            <div class="project__links">
+                                <a href="#" class="btn btn--small" target="_blank">Смотреть</a>
+                                <a href="#" class="btn btn--small btn--outline" target="_blank">Код на GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="projects-note"></p>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section__title">Связаться со мной</h2>
+                <div class="contact__content">
+                    <p>Если хотите предложить работу или просто поболтать о коде — пишите :)</p>
+                <div class="contact__links">
+                     <a href="#" class="btn btn--outline btn--small" target="_blank">GitHub</a>
+                      <a href="#" class="btn btn--outline btn--small" target="_blank">Telegram</a>
+                      <a href="mailto:affik0407@gmail.com" class="btn btn--outline btn--small">affik0407@gmail.com</a>
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Саидмуродов Афзал · начинающий веб‑разработчик</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
